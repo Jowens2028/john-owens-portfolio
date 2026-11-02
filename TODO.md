@@ -1,4 +1,5 @@
-# Assignment deliverables
+# Project Milestone 2: Styled & Responsive
 
-- [x] Build a multi-section HTML page about yourself or a topic you care about, with at least five different semantic elements, a correct h1 → h2 → h3 heading hierarchy, an image with descriptive alt text, an ordered or unordered list, and valid document structure (doctype, html, head with title, body).
-- [x] Add a separate CSS file linked from the HTML head with `<link rel="stylesheet">`; use element, class, and ID selector types; demonstrate margin, padding, and border deliberately on at least three elements; use at least two complementary colors on text, backgrounds, or borders; make the page look intentionally styled; and keep the CSS file visible in the GitHub repository for submission.
+- [x] **Styling across all pages:** Apply CSS to the Milestone 1 skeleton across Home, Projects / Work, and About / Contact. Add a linked CSS file applying the planned color palette and a Google Font pairing on all pages; use at least three selector types (type, class, ID); use a consistent 8px spacing system; and make every page visually organized rather than default browser output.
+- [x] **Responsive layout:** Use Flexbox or Grid for at least one multi-column section. Include at least two `@media` queries, and make the site work at 320px (mobile), 768px (tablet), and 1200px (desktop).
+- [ ] **GitHub Pages delivery:** Commit and push the updated site to the GitHub repository and ensure the site is live on GitHub Pages; provide the updated GitHub repository URL for submission.

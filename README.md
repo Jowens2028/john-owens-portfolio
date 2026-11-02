@@ -1,7 +1,17 @@
-# My First Web Page
+# John Owens — Student Portfolio
 
-This repository contains John Owens’s beginner HTML assignment about starting to learn IT, now styled for the CSS follow-up assignment.
+A three-page responsive student portfolio built with semantic HTML and a shared CSS stylesheet. It uses the planned navy, ivory, teal, and clay palette, a DM Serif Display and Inter Google Font pairing, and an 8px spacing scale. Flexbox and Grid layouts adapt across phone, tablet, and desktop sizes.
 
-Open `index.html` in a browser. It links to the separate `styles.css` file in the document head and uses semantic HTML, a heading hierarchy, an ordered list, and a descriptive alt attribute for its image. The CSS demonstrates element, class, and ID selectors; deliberate margin, padding, and borders; and a complementary navy-and-coral color scheme.
+## Pages and files
 
-The page image is stored locally as `learning-it.jpg`, so it loads when the repository files are opened together.
+- `index.html` — Home and featured learning
+- `projects.html` — Projects / Work
+- `about.html` — About / Contact
+- `styles.css` — Shared palette, typography, layout, and responsive breakpoints
+- `learning-it.jpg` — Existing image featured on the Home page
+
+All three pages share navigation and link to the same stylesheet. The contact area is intentionally a placeholder; add preferred contact details before sharing if you want them public.
+
+## GitHub Pages
+
+The site is configured to publish from the repository’s `main` branch at its root. The expected live URL is <https://jowens2028.github.io/john-owens-portfolio/>.
