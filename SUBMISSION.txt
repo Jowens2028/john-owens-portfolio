@@ -1,0 +1,19 @@
+STUDENT: John Owens
+PORTFOLIO NAME: John Owens | Student Portfolio
+ASSIGNMENT: Project Milestone 2 — Styled & Responsive
+
+LIVE SITE (GitHub Pages):
+https://jowens2028.github.io/john-owens-portfolio/
+
+GITHUB REPOSITORY TO SUBMIT:
+https://github.com/Jowens2028/john-owens-portfolio
+
+SITE FILES:
+index.html — Home page
+projects.html — Projects / Work page
+about.html — About / Contact page
+styles.css — Shared styling and responsive layouts
+learning-it.jpg — Home page image
+manus-routes.json — Route manifest
+README.md — Project details and links
+SUBMISSION.txt — This assignment handoff
