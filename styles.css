@@ -3,7 +3,7 @@
   color-scheme: light;
   --navy: #1f3448;
   --ivory: #f7f4ee;
-  --teal: #4d827e;
+  --teal: #2f625e;
   --clay: #d58b70;
   --charcoal: #30343b;
   --paper: #fffdfa;
@@ -54,10 +54,20 @@ a:hover {
   color: var(--navy);
 }
 
-a:focus-visible {
-  outline: 3px solid var(--clay);
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--teal);
   outline-offset: 4px;
   border-radius: 4px;
+}
+
+.site-header a:focus-visible,
+.hero a:focus-visible,
+.site-footer a:focus-visible {
+  outline-color: var(--paper);
 }
 
 h1,
@@ -527,7 +537,7 @@ p:last-child {
 }
 
 .reflection-mark {
-  color: var(--clay);
+  color: #8a4f3b;
   font-size: 36px;
   line-height: 1;
 }
@@ -585,19 +595,126 @@ p:last-child {
   color: #59636a;
 }
 
-.contact-placeholder {
-  display: grid;
-  margin-top: var(--space-3);
+.form-demo-note {
+  margin-block: var(--space-3);
   padding: var(--space-2);
-  gap: var(--space-1);
-  border-radius: 8px;
+  border-left: 4px solid var(--teal);
+  border-radius: 4px;
   background: var(--paper);
-  color: var(--navy);
+  color: var(--charcoal);
   font-size: 14px;
 }
 
-.contact-placeholder span {
+.contact-form {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.form-fieldset {
+  display: grid;
+  margin: 0;
+  padding: var(--space-2);
+  gap: var(--space-2);
+  border: 1px solid #7e898e;
+  border-radius: 8px;
+}
+
+.form-fieldset legend {
+  padding-inline: var(--space-1);
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.form-field {
+  display: grid;
+  gap: 6px;
+}
+
+.form-field label {
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.form-field label span,
+.optional-label {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #68757b;
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--charcoal);
+  font: inherit;
+}
+
+.form-field textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-field input:focus-visible,
+.form-field select:focus-visible,
+.form-field textarea:focus-visible {
+  border-color: var(--teal);
+}
+
+.form-field input[aria-invalid="true"],
+.form-field textarea[aria-invalid="true"] {
+  border: 2px solid #9b1c1c;
+}
+
+.field-hint,
+.field-error {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.field-hint {
   color: #59636a;
+}
+
+.field-error {
+  color: #8c1d18;
+  font-weight: 700;
+}
+
+.form-errors {
+  padding: var(--space-2);
+  border: 2px solid #8c1d18;
+  border-radius: 8px;
+  background: #fff7f6;
+  color: #741711;
+}
+
+.form-errors p {
+  margin-bottom: var(--space-1);
+  font-weight: 700;
+}
+
+.form-errors ul {
+  margin: 0;
+  padding-left: var(--space-3);
+}
+
+.form-errors a {
+  color: #741711;
+  font-weight: 700;
+}
+
+.form-status {
+  margin: 0;
+  color: var(--teal);
+  font-size: 14px;
+  font-weight: 700;
 }
 
 .values-section {
