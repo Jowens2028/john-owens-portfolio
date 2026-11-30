@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A JavaScript interaction practice page by John Owens.">
+  <title>JavaScript Interactivity | John Owens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="javascript-interactivity.css">
+  <script src="javascript-interactivity.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">JO</span>
+        <span class="brand-copy"><strong>John Owens</strong><span>Student portfolio</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects / Work</a></li>
+          <li><a href="about.html">About / Contact</a></li>
+          <li><a href="javascript-interactivity.html" aria-current="page">JavaScript Lab</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main" id="main-content">
+    <section class="page-intro" aria-labelledby="page-title">
+      <p class="eyebrow eyebrow-accent">JavaScript practice</p>
+      <h1 id="page-title">Interactive JavaScript Lab</h1>
+      <p class="intro-lede">This page shows three ways JavaScript can make a website interactive: changing page content, responding to typing, and building a list.</p>
+    </section>
+
+    <section class="interaction-card" aria-labelledby="button-heading">
+      <p class="interaction-number">01 · Button interaction</p>
+      <h2 id="button-heading">Change the page content</h2>
+      <p id="button-message" class="interaction-message" aria-live="polite">Click the button to see a new message appear here.</p>
+      <button class="button button-light" id="message-button" type="button">Show a message</button>
+    </section>
+
+    <section class="interaction-card" aria-labelledby="style-heading">
+      <p class="interaction-number">02 · Live style change</p>
+      <h2 id="style-heading">Type something below</h2>
+      <p>As you type, the preview box changes its color and border to show that the page is responding to your input.</p>
+      <label class="lab-label" for="live-input">Your text</label>
+      <input class="lab-input" id="live-input" type="text" maxlength="80" placeholder="Start typing here..." autocomplete="off">
+      <div class="live-preview" id="live-preview" aria-live="polite">
+        <strong>Live preview</strong>
+        <p id="preview-text">Your typed text will appear here.</p>
+      </div>
+    </section>
+
+    <section class="interaction-card" aria-labelledby="list-heading">
+      <p class="interaction-number">03 · Dynamic list</p>
+      <h2 id="list-heading">My learning goals</h2>
+      <p>Add a goal to the list. You can also remove a goal when you finish it.</p>
+      <form id="goal-form" class="goal-form">
+        <label class="lab-label" for="goal-input">New learning goal</label>
+        <div class="goal-entry">
+          <input class="lab-input" id="goal-input" type="text" maxlength="100" placeholder="Example: Practice JavaScript" required>
+          <button class="button button-light" type="submit">Add goal</button>
+        </div>
+        <p class="input-hint" id="goal-hint">Enter a goal and select Add goal.</p>
+      </form>
+      <ul class="goal-list" id="goal-list" aria-label="Learning goals">
+        <li class="goal-item"><span>Keep practicing HTML and CSS</span><button class="remove-goal" type="button" aria-label="Remove Keep practicing HTML and CSS">Remove</button></li>
+        <li class="goal-item"><span>Learn more JavaScript</span><button class="remove-goal" type="button" aria-label="Remove Learn more JavaScript">Remove</button></li>
+      </ul>
+      <p class="list-status" id="list-status" aria-live="polite">There are 2 learning goals.</p>
+    </section>
+
+    <p class="lab-footer-note">This page uses a separate JavaScript file and event listeners. It does not use inline onclick attributes.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 John Owens · Student portfolio</p>
+      <a href="index.html">Back to home</a>
+    </div>
+  </footer>
+</body>
+</html>
