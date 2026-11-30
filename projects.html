@@ -43,8 +43,15 @@
         </div>
         <p>Each project is a chance to practice one more skill.</p>
       </div>
+      <div class="project-filters" role="group" aria-label="Filter projects by skill">
+        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All projects</button>
+        <button class="filter-button" type="button" data-filter="html" aria-pressed="false">HTML</button>
+        <button class="filter-button" type="button" data-filter="css" aria-pressed="false">CSS</button>
+        <button class="filter-button" type="button" data-filter="responsive" aria-pressed="false">Responsive design</button>
+      </div>
+      <p class="filter-status" id="filter-status" aria-live="polite">Showing all 3 projects.</p>
       <div class="project-grid">
-        <article class="project-card" id="first-web-page">
+        <article class="project-card" id="first-web-page" data-category="html">
           <div class="project-number" aria-hidden="true">01</div>
           <p class="project-type">HTML foundations</p>
           <h3>My first web page</h3>
@@ -55,7 +62,7 @@
             <li>Accessibility</li>
           </ul>
         </article>
-        <article class="project-card project-card-clay" id="css-style-pass">
+        <article class="project-card project-card-clay" id="css-style-pass" data-category="css">
           <div class="project-number" aria-hidden="true">02</div>
           <p class="project-type">CSS foundations</p>
           <h3>Adding color and style</h3>
@@ -66,7 +73,7 @@
             <li>Selectors</li>
           </ul>
         </article>
-        <article class="project-card project-card-teal" id="responsive-portfolio">
+        <article class="project-card project-card-teal" id="responsive-portfolio" data-category="responsive">
           <div class="project-number" aria-hidden="true">03</div>
           <p class="project-type">Responsive design</p>
           <h3>A portfolio for different screens</h3>
@@ -96,5 +103,6 @@
       <a href="index.html">Back to Home <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
+  <script src="projects-filter.js" defer></script>
 </body>
 </html>
