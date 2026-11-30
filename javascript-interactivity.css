@@ -1,0 +1,163 @@
+/* Styles for the JavaScript Interactivity Lab page. */
+.interaction-card {
+  margin-top: var(--space-4);
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+}
+
+.interaction-number {
+  margin-bottom: var(--space-1);
+  color: var(--teal);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.interaction-card h2 {
+  margin-bottom: var(--space-2);
+}
+
+.interaction-message {
+  max-width: 680px;
+  margin-bottom: var(--space-3);
+  padding: var(--space-2);
+  border-left: 4px solid var(--clay);
+  background: var(--ivory);
+}
+
+.lab-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.lab-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 2px solid #68757b;
+  border-radius: 8px;
+  background: white;
+  color: var(--charcoal);
+  font: inherit;
+}
+
+.lab-input:focus-visible {
+  border-color: var(--teal);
+  outline: 3px solid rgb(47 98 94 / 25%);
+  outline-offset: 2px;
+}
+
+.live-preview {
+  margin-top: var(--space-3);
+  padding: var(--space-3);
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: var(--ivory);
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.live-preview p {
+  margin: var(--space-1) 0 0;
+  overflow-wrap: anywhere;
+}
+
+.live-preview.has-text {
+  border-color: var(--teal);
+  background: var(--mist);
+}
+
+.goal-form {
+  margin-top: var(--space-3);
+}
+
+.goal-entry {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.goal-entry .lab-input {
+  flex: 1;
+}
+
+.input-hint {
+  margin: var(--space-1) 0 0;
+  color: #59636a;
+  font-size: 13px;
+}
+
+.goal-list {
+  display: grid;
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  gap: var(--space-1);
+  list-style: none;
+}
+
+.goal-item {
+  display: flex;
+  min-height: 52px;
+  padding: var(--space-1) var(--space-2);
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--ivory);
+}
+
+.goal-item span {
+  overflow-wrap: anywhere;
+}
+
+.remove-goal {
+  min-height: 40px;
+  padding: 6px 12px;
+  border: 1px solid var(--teal);
+  border-radius: 999px;
+  background: white;
+  color: var(--navy);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.remove-goal:hover {
+  background: var(--navy);
+  color: white;
+}
+
+.list-status {
+  margin-top: var(--space-2);
+  color: var(--teal);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.lab-footer-note {
+  margin-top: var(--space-4);
+  color: #59636a;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .interaction-card {
+    padding: var(--space-3);
+  }
+
+  .goal-entry {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .goal-entry .button {
+    width: 100%;
+  }
+}
