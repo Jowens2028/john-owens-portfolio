@@ -4,7 +4,6 @@
 
   const summary = document.querySelector("#form-errors");
   const status = document.querySelector("#form-status");
-  const checkButton = document.querySelector("#check-contact-form");
   const fields = [
     {
       input: document.querySelector("#contact-name"),
@@ -79,7 +78,10 @@
     status.textContent = "Your entries look complete. No message was sent or stored because this practice form is not connected to a delivery service.";
   };
 
-  checkButton.addEventListener("click", checkForm);
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    checkForm();
+  });
 
   fields.forEach((field) => {
     field.input.addEventListener("input", () => {
@@ -93,6 +95,7 @@
           summary.replaceChildren();
         }
       }
+      status.textContent = "";
     });
   });
 
