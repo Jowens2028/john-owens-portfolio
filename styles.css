@@ -909,3 +909,108 @@ p:last-child {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Milestone 3: interactive project filters and live GitHub profile card. */
+.project-filters {
+  display: flex;
+  margin-bottom: var(--space-1);
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.filter-button {
+  min-height: 44px;
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--teal);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--navy);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.filter-button:hover,
+.filter-button.is-active {
+  background: var(--teal);
+  color: var(--paper);
+}
+
+.filter-status {
+  margin-bottom: var(--space-3);
+  color: #59636a;
+  font-size: 14px;
+}
+
+.project-card[hidden] {
+  display: none;
+}
+
+.github-panel {
+  display: grid;
+  margin-top: var(--space-8);
+  padding: var(--space-4);
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+}
+
+.github-panel h2 {
+  margin-bottom: var(--space-2);
+}
+
+.github-panel-copy > p:last-child {
+  color: #59636a;
+}
+
+.github-profile {
+  display: flex;
+  min-height: 120px;
+  padding: var(--space-3);
+  align-items: center;
+  gap: var(--space-3);
+  border-radius: 12px;
+  background: var(--mist);
+}
+
+.github-avatar {
+  width: 72px;
+  height: 72px;
+  flex: 0 0 72px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.github-profile-details h3 {
+  margin-bottom: 2px;
+  font-size: 22px;
+}
+
+.github-profile-details p {
+  margin-bottom: var(--space-1);
+  color: #59636a;
+  font-size: 14px;
+}
+
+.github-profile-details .github-repos {
+  color: var(--navy);
+  font-weight: 700;
+}
+
+@media (max-width: 767px) {
+  .github-panel {
+    grid-template-columns: minmax(0, 1fr);
+    padding: var(--space-3);
+    gap: var(--space-2);
+  }
+
+  .github-profile {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
