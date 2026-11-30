@@ -67,6 +67,17 @@
       </div>
     </section>
 
+    <section class="github-panel" aria-labelledby="github-heading">
+      <div class="github-panel-copy">
+        <p class="eyebrow eyebrow-accent">A live connection</p>
+        <h2 id="github-heading">What I’m building on GitHub</h2>
+        <p>This card loads public profile information from GitHub using JavaScript.</p>
+      </div>
+      <div class="github-profile" id="github-profile" aria-live="polite" aria-busy="true">
+        <p id="github-status">Loading my GitHub profile…</p>
+      </div>
+    </section>
+
     <section class="next-step-panel" aria-labelledby="next-heading">
       <div>
         <p class="eyebrow">One step at a time</p>
@@ -82,5 +93,6 @@
       <a href="#main-content">Back to top <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
+  <script src="github-profile.js" defer></script>
 </body>
 </html>
