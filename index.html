@@ -46,6 +46,22 @@
       </figure>
     </section>
 
+    <section class="music-panel" aria-labelledby="music-heading">
+      <div class="music-panel-copy">
+        <p class="eyebrow eyebrow-accent">Interactive feature</p>
+        <h2 id="music-heading">A soundtrack for exploring</h2>
+        <p>Press play for a soft instrumental loop while you explore. Music stays off until you start it.</p>
+      </div>
+      <div class="music-player">
+        <button class="button button-outline" id="music-toggle" type="button">Play music</button>
+        <p class="music-status" id="music-status" aria-live="polite" aria-atomic="true">Music is off.</p>
+        <audio id="portfolio-audio" preload="none" loop aria-label="Original instrumental portfolio soundtrack">
+          <source src="portfolio-ambient.mp3" type="audio/mpeg">
+          Your browser does not support audio. <a href="portfolio-ambient.mp3">Open the soundtrack file.</a>
+        </audio>
+      </div>
+    </section>
+
     <section class="section-block" aria-labelledby="featured-heading">
       <div class="section-heading">
         <p class="eyebrow eyebrow-accent">A work in progress</p>
@@ -94,6 +110,7 @@
       <a href="#main-content">Back to top <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
+  <script src="music-player.js" defer></script>
   <script src="github-profile.js" defer></script>
 </body>
 </html>

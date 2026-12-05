@@ -20,6 +20,7 @@
 - `contact-form.js` — Accessible client-side validation for the practice contact form
 - `projects-filter.js` — Keyboard-accessible project filter buttons (DOM interaction)
 - `github-profile.js` — Fetches public GitHub profile data and handles loading/errors (API bonus)
+- `music-player.js` and `portfolio-ambient.mp3` — Optional looping instrumental on the Home page; playback begins only after the visitor selects Play.
 - `learning-it.jpg` — Image used on the Home page
 - `manus-routes.json` — Page route manifest
 - `SUBMISSION.txt` — Plain-text copy of the student, assignment, and submission information
@@ -35,6 +36,7 @@ The three HTML pages share navigation and one consistent color palette. The site
 - I added client-side validation on form submission with a linked error summary, field-specific messages, and focus directed to the first invalid field.
 - I added project filter buttons that show or hide project cards without reloading the page. The buttons work with a keyboard and announce the number of visible projects.
 - I added a GitHub profile card that fetches public profile information from GitHub and displays a helpful error with a retry button if the request fails.
+- I added a Home-page Play/Pause music button with a live status message; the soundtrack does not autoplay.
 - I marked the form as a front-end demo and explain that it does not send or store messages.
 
 ## Intentional visual design choices
